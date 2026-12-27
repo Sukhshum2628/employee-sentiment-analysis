@@ -1,0 +1,11 @@
+employee,total_messages,avg_sentiment,total_score
+bobette.riner@ipgdirect.com,217,0.33640552995391704,73
+johnny.palmer@enron.com,213,0.3192488262910798,68
+patti.thompson@enron.com,225,0.29777777777777775,67
+kayne.coulter@enron.com,174,0.28160919540229884,49
+lydia.delgado@enron.com,284,0.2711267605633803,77
+rhonda.denton@enron.com,172,0.26744186046511625,46
+john.arnold@enron.com,256,0.265625,68
+sally.beck@enron.com,227,0.2599118942731278,59
+don.baughman@enron.com,213,0.24882629107981222,53
+eric.bass@enron.com,210,0.24761904761904763,52

@@ -1,0 +1,241 @@
+employee_id,employee_name,department,date,message
+E008,Henry Brown,Sales,2026-01-01,Burnout is becoming a serious issue with the current workload.
+E001,Alice Johnson,Engineering,2026-01-01,Thanks for the helpful feedback and support on the client demo.
+E003,Carol Davis,Product,2026-01-01,I appreciate the recognition and clear communication from leadership.
+E006,Frank Wilson,Engineering,2026-01-04,Disappointed with how the recent reorganization was communicated.
+E002,Bob Smith,Engineering,2026-01-04,Disappointed with how the recent reorganization was communicated.
+E008,Henry Brown,Sales,2026-01-05,Feeling overwhelmed with constant overtime and unclear priorities.
+E002,Bob Smith,Engineering,2026-01-07,Frustrated by the repeated delays and lack of support on this ticket.
+E004,David Lee,Sales,2026-01-07,Scheduled a follow-up call for next Tuesday at 2 PM.
+E006,Frank Wilson,Engineering,2026-01-08,Excited about the new roadmap and growth opportunities this quarter.
+E008,Henry Brown,Sales,2026-01-08,Scheduled a follow-up call for next Tuesday at 2 PM.
+E004,David Lee,Sales,2026-01-09,Disappointed with how the recent reorganization was communicated.
+E007,Grace Kim,Marketing,2026-01-10,Frustrated by the repeated delays and lack of support on this ticket.
+E008,Henry Brown,Sales,2026-01-10,I appreciate the recognition and clear communication from leadership.
+E006,Frank Wilson,Engineering,2026-01-11,Frustrated by the repeated delays and lack of support on this ticket.
+E005,Eva Martinez,HR,2026-01-12,Attended the weekly sync and updated the project tracker.
+E001,Alice Johnson,Engineering,2026-01-12,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E008,Henry Brown,Sales,2026-01-13,Feeling overwhelmed with constant overtime and unclear priorities.
+E003,Carol Davis,Product,2026-01-13,Excited about the new roadmap and growth opportunities this quarter.
+E007,Grace Kim,Marketing,2026-01-14,Excited about the new roadmap and growth opportunities this quarter.
+E004,David Lee,Sales,2026-01-15,I appreciate the recognition and clear communication from leadership.
+E006,Frank Wilson,Engineering,2026-01-15,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E003,Carol Davis,Product,2026-01-15,Feeling overwhelmed with constant overtime and unclear priorities.
+E002,Bob Smith,Engineering,2026-01-16,Burnout is becoming a serious issue with the current workload.
+E007,Grace Kim,Marketing,2026-01-16,"Great collaboration on the sprint release today, really proud of the team!"
+E005,Eva Martinez,HR,2026-01-17,I appreciate the recognition and clear communication from leadership.
+E004,David Lee,Sales,2026-01-17,I appreciate the recognition and clear communication from leadership.
+E003,Carol Davis,Product,2026-01-18,Please review the attached document before Friday's meeting.
+E003,Carol Davis,Product,2026-01-18,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E006,Frank Wilson,Engineering,2026-01-19,The quarterly report has been uploaded to the shared drive.
+E002,Bob Smith,Engineering,2026-01-19,Another missed deadline due to broken tooling and poor coordination.
+E008,Henry Brown,Sales,2026-01-21,Disappointed with how the recent reorganization was communicated.
+E002,Bob Smith,Engineering,2026-01-22,Feeling overwhelmed with constant overtime and unclear priorities.
+E002,Bob Smith,Engineering,2026-01-24,The quarterly report has been uploaded to the shared drive.
+E008,Henry Brown,Sales,2026-01-24,Feeling overwhelmed with constant overtime and unclear priorities.
+E001,Alice Johnson,Engineering,2026-01-24,Frustrated by the repeated delays and lack of support on this ticket.
+E006,Frank Wilson,Engineering,2026-01-24,Frustrated by the repeated delays and lack of support on this ticket.
+E001,Alice Johnson,Engineering,2026-01-24,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E008,Henry Brown,Sales,2026-01-24,Disappointed with how the recent reorganization was communicated.
+E007,Grace Kim,Marketing,2026-01-24,"Great collaboration on the sprint release today, really proud of the team!"
+E004,David Lee,Sales,2026-01-25,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E005,Eva Martinez,HR,2026-01-26,Burnout is becoming a serious issue with the current workload.
+E006,Frank Wilson,Engineering,2026-01-26,Disappointed with how the recent reorganization was communicated.
+E001,Alice Johnson,Engineering,2026-01-28,The quarterly report has been uploaded to the shared drive.
+E006,Frank Wilson,Engineering,2026-01-29,Thanks for the helpful feedback and support on the client demo.
+E007,Grace Kim,Marketing,2026-01-31,Another missed deadline due to broken tooling and poor coordination.
+E006,Frank Wilson,Engineering,2026-01-31,Please review the attached document before Friday's meeting.
+E008,Henry Brown,Sales,2026-01-31,Frustrated by the repeated delays and lack of support on this ticket.
+E003,Carol Davis,Product,2026-02-02,Standard maintenance window is planned for this weekend.
+E005,Eva Martinez,HR,2026-02-03,Feeling overwhelmed with constant overtime and unclear priorities.
+E002,Bob Smith,Engineering,2026-02-04,Attended the weekly sync and updated the project tracker.
+E008,Henry Brown,Sales,2026-02-04,Another missed deadline due to broken tooling and poor coordination.
+E004,David Lee,Sales,2026-02-05,Standard maintenance window is planned for this weekend.
+E008,Henry Brown,Sales,2026-02-05,Burnout is becoming a serious issue with the current workload.
+E002,Bob Smith,Engineering,2026-02-05,Scheduled a follow-up call for next Tuesday at 2 PM.
+E008,Henry Brown,Sales,2026-02-06,Please review the attached document before Friday's meeting.
+E004,David Lee,Sales,2026-02-07,Attended the weekly sync and updated the project tracker.
+E003,Carol Davis,Product,2026-02-08,Burnout is becoming a serious issue with the current workload.
+E008,Henry Brown,Sales,2026-02-08,Disappointed with how the recent reorganization was communicated.
+E005,Eva Martinez,HR,2026-02-09,Excited about the new roadmap and growth opportunities this quarter.
+E004,David Lee,Sales,2026-02-09,Thanks for the helpful feedback and support on the client demo.
+E008,Henry Brown,Sales,2026-02-09,Please review the attached document before Friday's meeting.
+E001,Alice Johnson,Engineering,2026-02-10,The quarterly report has been uploaded to the shared drive.
+E004,David Lee,Sales,2026-02-10,"Great collaboration on the sprint release today, really proud of the team!"
+E004,David Lee,Sales,2026-02-11,The quarterly report has been uploaded to the shared drive.
+E005,Eva Martinez,HR,2026-02-11,Standard maintenance window is planned for this weekend.
+E001,Alice Johnson,Engineering,2026-02-12,Standard maintenance window is planned for this weekend.
+E008,Henry Brown,Sales,2026-02-13,Burnout is becoming a serious issue with the current workload.
+E001,Alice Johnson,Engineering,2026-02-14,Scheduled a follow-up call for next Tuesday at 2 PM.
+E003,Carol Davis,Product,2026-02-15,Feeling overwhelmed with constant overtime and unclear priorities.
+E005,Eva Martinez,HR,2026-02-16,Disappointed with how the recent reorganization was communicated.
+E007,Grace Kim,Marketing,2026-02-20,Thanks for the helpful feedback and support on the client demo.
+E006,Frank Wilson,Engineering,2026-02-22,The quarterly report has been uploaded to the shared drive.
+E001,Alice Johnson,Engineering,2026-02-22,Disappointed with how the recent reorganization was communicated.
+E006,Frank Wilson,Engineering,2026-02-24,Scheduled a follow-up call for next Tuesday at 2 PM.
+E007,Grace Kim,Marketing,2026-02-24,Frustrated by the repeated delays and lack of support on this ticket.
+E008,Henry Brown,Sales,2026-02-24,Another missed deadline due to broken tooling and poor coordination.
+E002,Bob Smith,Engineering,2026-02-25,Standard maintenance window is planned for this weekend.
+E004,David Lee,Sales,2026-02-25,The quarterly report has been uploaded to the shared drive.
+E007,Grace Kim,Marketing,2026-02-26,Excited about the new roadmap and growth opportunities this quarter.
+E005,Eva Martinez,HR,2026-02-27,Frustrated by the repeated delays and lack of support on this ticket.
+E006,Frank Wilson,Engineering,2026-02-27,Attended the weekly sync and updated the project tracker.
+E001,Alice Johnson,Engineering,2026-02-28,"Great collaboration on the sprint release today, really proud of the team!"
+E002,Bob Smith,Engineering,2026-03-01,Disappointed with how the recent reorganization was communicated.
+E003,Carol Davis,Product,2026-03-03,"Great collaboration on the sprint release today, really proud of the team!"
+E003,Carol Davis,Product,2026-03-03,"Great collaboration on the sprint release today, really proud of the team!"
+E008,Henry Brown,Sales,2026-03-04,Disappointed with how the recent reorganization was communicated.
+E002,Bob Smith,Engineering,2026-03-05,Standard maintenance window is planned for this weekend.
+E008,Henry Brown,Sales,2026-03-05,Feeling overwhelmed with constant overtime and unclear priorities.
+E001,Alice Johnson,Engineering,2026-03-05,"Great collaboration on the sprint release today, really proud of the team!"
+E002,Bob Smith,Engineering,2026-03-05,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E008,Henry Brown,Sales,2026-03-06,Feeling overwhelmed with constant overtime and unclear priorities.
+E005,Eva Martinez,HR,2026-03-06,Thanks for the helpful feedback and support on the client demo.
+E006,Frank Wilson,Engineering,2026-03-06,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E006,Frank Wilson,Engineering,2026-03-08,Excited about the new roadmap and growth opportunities this quarter.
+E003,Carol Davis,Product,2026-03-09,Standard maintenance window is planned for this weekend.
+E007,Grace Kim,Marketing,2026-03-09,Disappointed with how the recent reorganization was communicated.
+E004,David Lee,Sales,2026-03-09,Excited about the new roadmap and growth opportunities this quarter.
+E004,David Lee,Sales,2026-03-09,Standard maintenance window is planned for this weekend.
+E004,David Lee,Sales,2026-03-10,"Great collaboration on the sprint release today, really proud of the team!"
+E003,Carol Davis,Product,2026-03-10,Feeling overwhelmed with constant overtime and unclear priorities.
+E004,David Lee,Sales,2026-03-10,The quarterly report has been uploaded to the shared drive.
+E003,Carol Davis,Product,2026-03-11,Thanks for the helpful feedback and support on the client demo.
+E004,David Lee,Sales,2026-03-11,I appreciate the recognition and clear communication from leadership.
+E007,Grace Kim,Marketing,2026-03-11,Scheduled a follow-up call for next Tuesday at 2 PM.
+E003,Carol Davis,Product,2026-03-12,"Great collaboration on the sprint release today, really proud of the team!"
+E006,Frank Wilson,Engineering,2026-03-13,Burnout is becoming a serious issue with the current workload.
+E006,Frank Wilson,Engineering,2026-03-13,Burnout is becoming a serious issue with the current workload.
+E005,Eva Martinez,HR,2026-03-15,I appreciate the recognition and clear communication from leadership.
+E008,Henry Brown,Sales,2026-03-16,Excited about the new roadmap and growth opportunities this quarter.
+E008,Henry Brown,Sales,2026-03-16,Burnout is becoming a serious issue with the current workload.
+E006,Frank Wilson,Engineering,2026-03-18,Scheduled a follow-up call for next Tuesday at 2 PM.
+E005,Eva Martinez,HR,2026-03-18,Another missed deadline due to broken tooling and poor coordination.
+E004,David Lee,Sales,2026-03-20,The quarterly report has been uploaded to the shared drive.
+E003,Carol Davis,Product,2026-03-21,"Great collaboration on the sprint release today, really proud of the team!"
+E008,Henry Brown,Sales,2026-03-22,Feeling overwhelmed with constant overtime and unclear priorities.
+E001,Alice Johnson,Engineering,2026-03-23,Scheduled a follow-up call for next Tuesday at 2 PM.
+E005,Eva Martinez,HR,2026-03-24,Feeling overwhelmed with constant overtime and unclear priorities.
+E006,Frank Wilson,Engineering,2026-03-24,Please review the attached document before Friday's meeting.
+E007,Grace Kim,Marketing,2026-03-26,Scheduled a follow-up call for next Tuesday at 2 PM.
+E003,Carol Davis,Product,2026-03-27,Scheduled a follow-up call for next Tuesday at 2 PM.
+E006,Frank Wilson,Engineering,2026-03-27,Standard maintenance window is planned for this weekend.
+E007,Grace Kim,Marketing,2026-03-28,Excited about the new roadmap and growth opportunities this quarter.
+E006,Frank Wilson,Engineering,2026-04-01,The quarterly report has been uploaded to the shared drive.
+E007,Grace Kim,Marketing,2026-04-03,Thanks for the helpful feedback and support on the client demo.
+E002,Bob Smith,Engineering,2026-04-03,Burnout is becoming a serious issue with the current workload.
+E004,David Lee,Sales,2026-04-03,"Great collaboration on the sprint release today, really proud of the team!"
+E004,David Lee,Sales,2026-04-04,Excited about the new roadmap and growth opportunities this quarter.
+E003,Carol Davis,Product,2026-04-05,Excited about the new roadmap and growth opportunities this quarter.
+E004,David Lee,Sales,2026-04-05,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E002,Bob Smith,Engineering,2026-04-09,Scheduled a follow-up call for next Tuesday at 2 PM.
+E002,Bob Smith,Engineering,2026-04-09,Frustrated by the repeated delays and lack of support on this ticket.
+E001,Alice Johnson,Engineering,2026-04-11,Attended the weekly sync and updated the project tracker.
+E005,Eva Martinez,HR,2026-04-13,Burnout is becoming a serious issue with the current workload.
+E005,Eva Martinez,HR,2026-04-14,Attended the weekly sync and updated the project tracker.
+E003,Carol Davis,Product,2026-04-15,Please review the attached document before Friday's meeting.
+E004,David Lee,Sales,2026-04-15,Please review the attached document before Friday's meeting.
+E003,Carol Davis,Product,2026-04-15,Frustrated by the repeated delays and lack of support on this ticket.
+E006,Frank Wilson,Engineering,2026-04-16,The quarterly report has been uploaded to the shared drive.
+E002,Bob Smith,Engineering,2026-04-18,Another missed deadline due to broken tooling and poor coordination.
+E005,Eva Martinez,HR,2026-04-18,"Great collaboration on the sprint release today, really proud of the team!"
+E006,Frank Wilson,Engineering,2026-04-19,"Great collaboration on the sprint release today, really proud of the team!"
+E005,Eva Martinez,HR,2026-04-19,Standard maintenance window is planned for this weekend.
+E002,Bob Smith,Engineering,2026-04-19,Standard maintenance window is planned for this weekend.
+E004,David Lee,Sales,2026-04-19,Thanks for the helpful feedback and support on the client demo.
+E003,Carol Davis,Product,2026-04-21,Excited about the new roadmap and growth opportunities this quarter.
+E002,Bob Smith,Engineering,2026-04-21,Disappointed with how the recent reorganization was communicated.
+E006,Frank Wilson,Engineering,2026-04-22,Standard maintenance window is planned for this weekend.
+E003,Carol Davis,Product,2026-04-22,I appreciate the recognition and clear communication from leadership.
+E005,Eva Martinez,HR,2026-04-23,Excited about the new roadmap and growth opportunities this quarter.
+E008,Henry Brown,Sales,2026-04-23,Attended the weekly sync and updated the project tracker.
+E005,Eva Martinez,HR,2026-04-23,Excited about the new roadmap and growth opportunities this quarter.
+E006,Frank Wilson,Engineering,2026-04-24,Standard maintenance window is planned for this weekend.
+E008,Henry Brown,Sales,2026-04-26,Please review the attached document before Friday's meeting.
+E005,Eva Martinez,HR,2026-04-26,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E005,Eva Martinez,HR,2026-04-27,The quarterly report has been uploaded to the shared drive.
+E002,Bob Smith,Engineering,2026-04-27,Another missed deadline due to broken tooling and poor coordination.
+E004,David Lee,Sales,2026-04-27,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E007,Grace Kim,Marketing,2026-04-27,Frustrated by the repeated delays and lack of support on this ticket.
+E001,Alice Johnson,Engineering,2026-04-28,Standard maintenance window is planned for this weekend.
+E004,David Lee,Sales,2026-04-28,Thanks for the helpful feedback and support on the client demo.
+E006,Frank Wilson,Engineering,2026-04-30,Thanks for the helpful feedback and support on the client demo.
+E003,Carol Davis,Product,2026-04-30,Another missed deadline due to broken tooling and poor coordination.
+E004,David Lee,Sales,2026-04-30,The quarterly report has been uploaded to the shared drive.
+E008,Henry Brown,Sales,2026-04-30,Another missed deadline due to broken tooling and poor coordination.
+E002,Bob Smith,Engineering,2026-05-01,Burnout is becoming a serious issue with the current workload.
+E005,Eva Martinez,HR,2026-05-03,"Great collaboration on the sprint release today, really proud of the team!"
+E007,Grace Kim,Marketing,2026-05-04,Frustrated by the repeated delays and lack of support on this ticket.
+E004,David Lee,Sales,2026-05-05,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E003,Carol Davis,Product,2026-05-05,Excited about the new roadmap and growth opportunities this quarter.
+E007,Grace Kim,Marketing,2026-05-06,"Great collaboration on the sprint release today, really proud of the team!"
+E003,Carol Davis,Product,2026-05-10,Burnout is becoming a serious issue with the current workload.
+E006,Frank Wilson,Engineering,2026-05-10,"Great collaboration on the sprint release today, really proud of the team!"
+E008,Henry Brown,Sales,2026-05-13,Frustrated by the repeated delays and lack of support on this ticket.
+E001,Alice Johnson,Engineering,2026-05-13,Feeling overwhelmed with constant overtime and unclear priorities.
+E005,Eva Martinez,HR,2026-05-14,Please review the attached document before Friday's meeting.
+E004,David Lee,Sales,2026-05-14,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E002,Bob Smith,Engineering,2026-05-15,Feeling overwhelmed with constant overtime and unclear priorities.
+E008,Henry Brown,Sales,2026-05-18,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E003,Carol Davis,Product,2026-05-20,Excited about the new roadmap and growth opportunities this quarter.
+E008,Henry Brown,Sales,2026-05-21,I appreciate the recognition and clear communication from leadership.
+E007,Grace Kim,Marketing,2026-05-21,Thanks for the helpful feedback and support on the client demo.
+E007,Grace Kim,Marketing,2026-05-21,"Great collaboration on the sprint release today, really proud of the team!"
+E002,Bob Smith,Engineering,2026-05-22,Standard maintenance window is planned for this weekend.
+E005,Eva Martinez,HR,2026-05-22,Feeling overwhelmed with constant overtime and unclear priorities.
+E005,Eva Martinez,HR,2026-05-22,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E008,Henry Brown,Sales,2026-05-22,Disappointed with how the recent reorganization was communicated.
+E008,Henry Brown,Sales,2026-05-22,Thanks for the helpful feedback and support on the client demo.
+E001,Alice Johnson,Engineering,2026-05-24,I appreciate the recognition and clear communication from leadership.
+E007,Grace Kim,Marketing,2026-05-24,"Great collaboration on the sprint release today, really proud of the team!"
+E002,Bob Smith,Engineering,2026-05-25,Burnout is becoming a serious issue with the current workload.
+E004,David Lee,Sales,2026-05-27,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E006,Frank Wilson,Engineering,2026-05-28,"Great collaboration on the sprint release today, really proud of the team!"
+E001,Alice Johnson,Engineering,2026-05-28,"Great collaboration on the sprint release today, really proud of the team!"
+E005,Eva Martinez,HR,2026-05-28,Scheduled a follow-up call for next Tuesday at 2 PM.
+E001,Alice Johnson,Engineering,2026-05-29,Attended the weekly sync and updated the project tracker.
+E004,David Lee,Sales,2026-05-29,Standard maintenance window is planned for this weekend.
+E003,Carol Davis,Product,2026-05-29,Burnout is becoming a serious issue with the current workload.
+E005,Eva Martinez,HR,2026-05-30,I appreciate the recognition and clear communication from leadership.
+E004,David Lee,Sales,2026-05-31,"Great collaboration on the sprint release today, really proud of the team!"
+E005,Eva Martinez,HR,2026-05-31,Burnout is becoming a serious issue with the current workload.
+E002,Bob Smith,Engineering,2026-06-01,Feeling overwhelmed with constant overtime and unclear priorities.
+E001,Alice Johnson,Engineering,2026-06-03,"Great collaboration on the sprint release today, really proud of the team!"
+E006,Frank Wilson,Engineering,2026-06-04,"Great collaboration on the sprint release today, really proud of the team!"
+E006,Frank Wilson,Engineering,2026-06-04,"Great collaboration on the sprint release today, really proud of the team!"
+E002,Bob Smith,Engineering,2026-06-05,Another missed deadline due to broken tooling and poor coordination.
+E003,Carol Davis,Product,2026-06-05,Attended the weekly sync and updated the project tracker.
+E005,Eva Martinez,HR,2026-06-06,Another missed deadline due to broken tooling and poor coordination.
+E001,Alice Johnson,Engineering,2026-06-06,Feeling overwhelmed with constant overtime and unclear priorities.
+E005,Eva Martinez,HR,2026-06-07,Another missed deadline due to broken tooling and poor coordination.
+E007,Grace Kim,Marketing,2026-06-08,Please review the attached document before Friday's meeting.
+E001,Alice Johnson,Engineering,2026-06-08,Excited about the new roadmap and growth opportunities this quarter.
+E006,Frank Wilson,Engineering,2026-06-09,Attended the weekly sync and updated the project tracker.
+E003,Carol Davis,Product,2026-06-10,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E004,David Lee,Sales,2026-06-10,"Great collaboration on the sprint release today, really proud of the team!"
+E008,Henry Brown,Sales,2026-06-10,Feeling overwhelmed with constant overtime and unclear priorities.
+E006,Frank Wilson,Engineering,2026-06-10,Scheduled a follow-up call for next Tuesday at 2 PM.
+E002,Bob Smith,Engineering,2026-06-12,Burnout is becoming a serious issue with the current workload.
+E006,Frank Wilson,Engineering,2026-06-14,Standard maintenance window is planned for this weekend.
+E002,Bob Smith,Engineering,2026-06-14,Disappointed with how the recent reorganization was communicated.
+E008,Henry Brown,Sales,2026-06-15,Disappointed with how the recent reorganization was communicated.
+E001,Alice Johnson,Engineering,2026-06-18,Disappointed with how the recent reorganization was communicated.
+E001,Alice Johnson,Engineering,2026-06-19,Excited about the new roadmap and growth opportunities this quarter.
+E006,Frank Wilson,Engineering,2026-06-19,Burnout is becoming a serious issue with the current workload.
+E007,Grace Kim,Marketing,2026-06-19,I appreciate the recognition and clear communication from leadership.
+E007,Grace Kim,Marketing,2026-06-19,Please review the attached document before Friday's meeting.
+E001,Alice Johnson,Engineering,2026-06-20,Burnout is becoming a serious issue with the current workload.
+E004,David Lee,Sales,2026-06-20,I appreciate the recognition and clear communication from leadership.
+E005,Eva Martinez,HR,2026-06-20,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E004,David Lee,Sales,2026-06-22,Another missed deadline due to broken tooling and poor coordination.
+E001,Alice Johnson,Engineering,2026-06-22,Another missed deadline due to broken tooling and poor coordination.
+E006,Frank Wilson,Engineering,2026-06-22,Disappointed with how the recent reorganization was communicated.
+E007,Grace Kim,Marketing,2026-06-23,Please review the attached document before Friday's meeting.
+E002,Bob Smith,Engineering,2026-06-24,Burnout is becoming a serious issue with the current workload.
+E004,David Lee,Sales,2026-06-25,"Great collaboration on the sprint release today, really proud of the team!"
+E004,David Lee,Sales,2026-06-28,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
+E002,Bob Smith,Engineering,2026-06-28,Another missed deadline due to broken tooling and poor coordination.
+E005,Eva Martinez,HR,2026-06-28,Disappointed with how the recent reorganization was communicated.
+E008,Henry Brown,Sales,2026-06-28,Feeling overwhelmed with constant overtime and unclear priorities.
+E005,Eva Martinez,HR,2026-06-29,Feeling overwhelmed with constant overtime and unclear priorities.
+E003,Carol Davis,Product,2026-06-30,"Awesome job everyone, the deployment went smoothly and ahead of schedule."
